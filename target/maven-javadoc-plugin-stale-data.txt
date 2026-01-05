@@ -1,0 +1,52 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/Users/Luis Matos/OneDrive - ISPGAYA/Documentos/NetBeansProjects/casa-inteligente/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Luis Matos/OneDrive - ISPGAYA/Documentos/NetBeansProjects/casa-inteligente/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'casa-inteligente 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'casa-inteligente 1.0-SNAPSHOT API'
+oop.casa_inteligente.enums
+oop.casa_inteligente.excecoes
+oop.casa_inteligente.gestao
+oop.casa_inteligente.gui
+oop.casa_inteligente.interfaces
+oop.casa_inteligente
+oop.casa_inteligente.modelo
+oop.casa_inteligente.modelo.dispositivos
+oop.casa_inteligente.modelo.utilizadores
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\src\main\java = 1765573905423
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\allclasses-index.html = 1767613247996
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\allpackages-index.html = 1767613247999
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\element-list = 1767613247584
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\help-doc.html = 1767613248048
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\index-all.html = 1767613248039
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\index.html = 1767613247965
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\member-search-index.js = 1767613248006
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\module-search-index.js = 1767613248001
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\overview-summary.html = 1767613248045
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\overview-tree.html = 1767613247951
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\package-search-index.js = 1767613248002
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\search.html = 1767613248041
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\serialized-form.html = 1767613247718
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\tag-search-index.js = 1767613248008
+C:\Users\Luis Matos\OneDrive - ISPGAYA\Documentos\NetBeansProjects\casa-inteligente\target\reports\apidocs\type-search-index.js = 1767613248003
